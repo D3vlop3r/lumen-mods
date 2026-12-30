@@ -30,6 +30,12 @@
       "name": "lumenauth-1.0.0.jar",
       "url": "https://github.com/D3vlop3r/lumen-mods/releases/download/mods/lumenauth-1.0.0.jar",
       "sha256": "93e6f57c02dba0005ba57466d07d04006b50a5c77d1cfd8171b65ec5899eab8d"
+    },
+    {
+      "name": "lumen-item-1.0.0.jar",
+      "url": "https://github.com/D3vlop3r/lumen-mods/releases/download/mods/lumen-item-1.0.0.jar",
+      "sha256": "325a2a87d7c3fbb086c49b5ca70bc74f1a9607cc368af020c06072008049464a"
+    }
     }
   ]
 }
